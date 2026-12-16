@@ -1,0 +1,10 @@
+project: savantenvs/mpack
+target: mpack-stream-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mpack-stream-fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/.build/mayhem/mpack-stream-fuzzer
+    libfuzzer: true
+    timeout: 5

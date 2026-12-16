@@ -1,0 +1,10 @@
+project: savantenvs/mpack
+target: mpack-fuzz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mpack-fuzz/testsuite
+
+cmds:
+  - cmd: /mayhem/.build/fuzz/mpack-fuzz
+    afl: true
+    timeout: 5

@@ -1,0 +1,10 @@
+project: savantenvs/mpack
+target: mpack-reader-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mpack-reader-fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/.build/mayhem/mpack-reader-fuzzer
+    libfuzzer: true
+    timeout: 5
